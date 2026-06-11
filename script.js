@@ -1,0 +1,1 @@
+function login(){const s=document.getElementById('senha').value;if(s==='aluno123')location='aluno.html';else if(s==='prof123')location='professor.html';else alert('Senha inválida');}
